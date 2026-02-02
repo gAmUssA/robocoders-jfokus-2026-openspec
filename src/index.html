@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shelly IoT Color Picker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Color Picker</h1>
+        </header>
+
+        <main>
+            <!-- Video Preview Section -->
+            <section class="video-section">
+                <div class="video-container">
+                    <video id="video" autoplay playsinline></video>
+                    <canvas id="sampling-canvas" class="hidden"></canvas>
+                </div>
+                <div id="camera-status" class="status-indicator">
+                    <span class="status-dot"></span>
+                    <span class="status-text">Camera: Initializing...</span>
+                </div>
+            </section>
+
+            <!-- Color Display Section -->
+            <section class="color-section">
+                <div id="color-swatch" class="color-swatch"></div>
+                <div id="color-values" class="color-values">
+                    <span>R: <span id="red-value">0</span></span>
+                    <span>G: <span id="green-value">0</span></span>
+                    <span>B: <span id="blue-value">0</span></span>
+                </div>
+            </section>
+
+            <!-- Bulb Status Section -->
+            <section class="bulb-section">
+                <div id="bulb-status" class="status-indicator">
+                    <span class="status-dot"></span>
+                    <span class="status-text">Bulb: Demo Mode</span>
+                </div>
+            </section>
+        </main>
+
+        <!-- Error Display -->
+        <div id="error-display" class="error-display hidden"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
